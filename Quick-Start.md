@@ -42,12 +42,12 @@ Step 6. Running the server.
 
         ./gimmmappserver
 
-This is it! At this point any messages send from you app will be delivered via the following callback in _application.cpp/h_. The default implementation simply echoes the message back to the sender after 5 secs. Re-implement the callback for your custom business logic.
+This is it! At this point any messages send from your app will be delivered via the following callback in _application.cpp/h_. The default implementation simply echoes the message back to the sender after 5 secs. Re-implement the callback for your custom business logic.
 
-`virtual void handleNewUpstreamMessage(const QJsonDocument& json);`
+`virtual void handleNewUpstreamMessage(const QJsonDocument& upstream_message);`
 
 There are various other callbacks provided for more customization. Implement the appropriate ones suitable for your application. There is also a convenience function provided for sending downstream messages.
 
-`void sendDownstreamMessage(const QJsondocument& downstream_msg);`
+`void sendDownstreamMessage(const QJsondocument& downstream_message);`
 
  
