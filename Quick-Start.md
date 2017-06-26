@@ -8,7 +8,7 @@ https://www.qt.io/download-open-source/?hsCtaTracking=f977210e-de67-475f-a32b-65
 
 `git clone --recursive https://github.com/rajeshkhumanthem/GIMMMAPPSERVER.git`
 
-You will see 2 git submodule in the project; 'GIMMM' and 'GIMMMLIB'. GIMMM is a daemon that handles all the connection logic/messaging etc with teh FCM Connection servers.  GIMMMLIB has some useful utilities for creating an external process (aka Business Application Layer) where your application messages will be handled.
+You will see 2 git submodule in the project along with the source code for the GIMMAPPSERVER; 'GIMMM' and 'GIMMMLIB'. GIMMM is a daemon that handles all the connection logic/messaging etc with teh FCM Connection servers.  GIMMMLIB has some useful utilities for creating an external process (aka Business Application Layer) where your application messages will be handled.
 
 ## Step 3. Build the GIMMM daemon.
 
