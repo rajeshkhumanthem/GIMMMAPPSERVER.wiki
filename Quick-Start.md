@@ -28,7 +28,7 @@ Update the _Server ID_ & _Server Key_ under **FCM SECTION**. The credentials are
 
         ./gimmm
 
-At this point you should be connected to the _Firebase Connection Servers_ and see the following heartbeat message printed at your console. The daemon is ready to recieve any messages you send from your ios application at this point. Any message recieved is printed to the console for debugging. It is also forwared to an external process (aka Business Application Layer) for handling the actual application message.
+At this point you should be connected to the _Firebase Connection Servers_ and see the following heartbeat message printed at your console. The daemon is ready to recieve any messages you send from your mobile application at this point. Any message recieved is printed to the console for debugging. It is also forwared to an external process (aka Business Application Layer) for handling the actual application message.
 
 ## Step 5. Build the GIMMMAPPSERVER
 
