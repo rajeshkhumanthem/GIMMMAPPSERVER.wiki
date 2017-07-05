@@ -46,7 +46,7 @@ This is it! At this point any messages send from your app will be delivered via 
 
 `virtual void handleNewUpstreamMessage(const QJsonDocument& upstream_message);`
 
-There are various other callbacks provided for more customization. Implement the appropriate ones suitable for your application. There is also a convenience function provided for sending downstream messages.
+There are various other callbacks provided for more customization. Implement the appropriate ones suitable for your application. There is also a convenience function provided for sending downstream messages to your mobile app.
 
 `void sendDownstreamMessage(const QJsondocument& downstream_message);`
 
